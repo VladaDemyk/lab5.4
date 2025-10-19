@@ -47,7 +47,7 @@ double S4(int k, double current_sum) {
     if (k < 1) {
         return current_sum;
     }
-    return S4(k - 1, current_sum + term(k)); 
+    return S4(k - 1, current_sum + term(k)); //supra
 }
 
 int main() {
